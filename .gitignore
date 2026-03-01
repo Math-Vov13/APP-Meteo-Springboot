@@ -1,0 +1,12 @@
+.env
+target/
+.idea/
+*.iml
+.DS_Store
+node_modules/
+dist/
+.angular/
+
+
+#Ignore vscode AI rules
+.github\instructions\codacy.instructions.md
